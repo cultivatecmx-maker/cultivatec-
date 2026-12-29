@@ -1,0 +1,1 @@
+(()=>{const t=document.querySelector('.wk-track');if(!t)return;document.querySelectorAll('[data-wk]').forEach(b=>b.addEventListener('click',()=>t.scrollBy({left:+b.dataset.wk*340,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})))})();

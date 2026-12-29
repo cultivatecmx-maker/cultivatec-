@@ -37,6 +37,7 @@
 <link rel="stylesheet" href="css/portada-azul.css">
 <link rel="stylesheet" href="css/animaciones.css">
 <link rel="stylesheet" href="css/escenas.css">
+<link rel="stylesheet" href="css/marca.css">
 <script src="js/analitica.js?v=20260729j" defer></script>
 
 <style>
@@ -197,118 +198,38 @@
 
 <main id="main">
 
-<!-- ==================== ESCENA DEL ROBOT ==================== -->
-<!-- El robot es sticky dentro de esta envoltura: baja con el scroll desde
-     el hero hasta la sección siguiente y ahí se queda centrado. -->
-<div class="escena">
-
-  <div class="robot-viajero" aria-hidden="true">
-    <div class="robot-caja"><div class="robot-3d"></div></div>
-  </div>
-
-<!-- ==================== HERO ==================== -->
-<header class="hero">
-  <p class="hero-nota" aria-hidden="true">Más niños,<br>más ideas.</p>
-  <div class="hero-deco" aria-hidden="true">
-    <svg class="g" style="left:6%;top:16%;width:46px;--dl:0s" viewBox="0 0 48 48" fill="none" stroke="#79ABEA" stroke-width="3" stroke-linejoin="round"><circle cx="24" cy="24" r="7"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5"/></svg>
-    <svg style="left:44%;top:9%;width:26px;--t:5s;--dl:.6s" viewBox="0 0 24 24" fill="#9CC7FF"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
-    <svg style="left:55%;bottom:18%;width:20px;--t:6s;--dl:1.2s" viewBox="0 0 24 24" fill="#FFD54A"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
-    <svg class="g" style="right:7%;bottom:30%;width:34px;--dl:0s" viewBox="0 0 48 48" fill="none" stroke="#9CC7FF" stroke-width="3" stroke-linejoin="round"><circle cx="24" cy="24" r="7"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5"/></svg>
-    <span style="left:36%;bottom:12%;font:700 1.1rem var(--font-display);color:#79ABEA;--t:6.5s;--dl:.3s">&lt;/&gt;</span>
-    <span style="right:30%;top:14%;font:700 1.3rem var(--font-display);color:#79ABEA;--t:5.5s;--dl:.9s">+</span>
-  </div>
-
-  <div class="orbe" aria-hidden="true"></div>
-
-  <div class="aurora" aria-hidden="true">
-    <span class="a1"></span><span class="a2"></span><span class="a3"></span>
-  </div>
-  <div class="hero-dots" aria-hidden="true"></div>
-
-  <svg class="cables" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <g stroke="#0958C2">
-      <path class="cable"     d="M-40 214 C 140 214, 196 132, 320 132 S 440 212, 524 192"/>
-      <path class="cable-luz" d="M-40 214 C 140 214, 196 132, 320 132 S 440 212, 524 192" stroke="#3D7DD9" color="#3D7DD9"/>
-    </g>
-    <g stroke="#0958C2">
-      <path class="cable"     d="M-40 706 C 160 706, 214 796, 360 796 S 506 716, 600 738"/>
-      <path class="cable-luz" d="M-40 706 C 160 706, 214 796, 360 796 S 506 716, 600 738" stroke="#79ABEA" color="#79ABEA" style="animation-delay:1.8s"/>
-    </g>
-    <g class="conector" stroke="#0958C2">
-      <circle cx="524" cy="192" r="5.5"/><circle cx="600" cy="738" r="5.5"/>
-    </g>
-    <g fill="#3D7DD9">
-      <circle class="nodo" cx="320" cy="132" r="4.5" style="transform-origin:320px 132px"/>
-      <circle class="nodo" cx="360" cy="796" r="4.5" style="transform-origin:360px 796px;animation-delay:1.2s"/>
-    </g>
-  </svg>
-
-  <div class="container hero-grid2">
-
-    <!-- Información -->
-    <div class="hero-copy">
-      <div class="hero-marca h-an h-an-1">
-        <img src="logo.png" alt="" width="42" height="35">
-        <span>Aprende con la metodología Cultivatec</span>
-      </div>
-
-      <h1 class="h-an h-an-2">Llevamos la <em>Educación STEM<svg class="hero-swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13 C 52 2, 96 19, 148 9 S 240 3, 296 11"/></svg></em> a Todos</h1>
-
-      <p class="hero-sub h-an h-an-3">CultivaKits accesibles para empezar, laboratorios de robótica para tu escuela y capacitación para tus docentes. Y talleres gratuitos donde no hay presupuesto.</p>
-
-      <div class="hero-acciones h-an h-an-4"><a href="tu-escuela.html#formulario" class="btn btn-primary btn-lg">Diseñemos tu laboratorio</a><a href="productos.html" class="btn btn-soft btn-lg">Ver CultivaKits</a></div>
-
-      <div class="hero-prueba h-an h-an-5">
-        <div><strong>+1,500</strong><span>vidas impactadas</span></div>
-        <div><strong>Decenas</strong><span>de escuelas e instituciones</span></div>
-        <div><strong>México</strong><span>por todo el país</span></div>
-      </div>
-
-      <p class="hero-alt h-an h-an-5">¿Prefieres escribirnos? <a href="mailto:ventas@cultivatec.com.mx">ventas@cultivatec.com.mx</a> · <a href="mailto:abraham@cultivatec.com.mx">abraham@cultivatec.com.mx</a></p>
+<!-- ==================== HERO (estilo cartel) ==================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="robotin" viewBox="0 0 240 300">
+ <g><rect x="48" y="226" width="144" height="36" rx="16" fill="#1968CE"/><circle cx="72" cy="262" r="23" fill="#0B2A5C"/><circle cx="72" cy="262" r="10" fill="#79ABEA"/><circle cx="168" cy="262" r="23" fill="#0B2A5C"/><circle cx="168" cy="262" r="10" fill="#79ABEA"/></g>
+ <g><rect x="70" y="138" width="100" height="92" rx="22" fill="#fff" stroke="#0B2A5C" stroke-width="5"/><circle cx="120" cy="184" r="14" fill="#79ABEA" stroke="#0B2A5C" stroke-width="4"/></g>
+ <g><rect x="36" y="146" width="30" height="62" rx="15" fill="#1968CE" stroke="#0B2A5C" stroke-width="4"/><circle cx="51" cy="214" r="11" fill="#fff" stroke="#0B2A5C" stroke-width="4"/></g>
+ <g class="ro-brazo-d"><rect x="174" y="146" width="30" height="62" rx="15" fill="#1968CE" stroke="#0B2A5C" stroke-width="4"/><circle cx="189" cy="214" r="11" fill="#fff" stroke="#0B2A5C" stroke-width="4"/></g>
+ <g><rect x="62" y="44" width="116" height="88" rx="28" fill="#fff" stroke="#0B2A5C" stroke-width="5"/><rect x="76" y="62" width="88" height="52" rx="18" fill="#0B2A5C"/><g class="ro-ojos" fill="#7FD6FF"><circle cx="102" cy="86" r="9"/><circle cx="138" cy="86" r="9"/></g><path d="M106 102q14 9 28 0" fill="none" stroke="#7FD6FF" stroke-width="4" stroke-linecap="round"/><rect x="48" y="72" width="14" height="36" rx="7" fill="#1968CE" stroke="#0B2A5C" stroke-width="3"/><rect x="178" y="72" width="14" height="36" rx="7" fill="#1968CE" stroke="#0B2A5C" stroke-width="3"/></g>
+ <g class="ro-antena"><rect x="117" y="22" width="6" height="24" fill="#0B2A5C"/><circle cx="120" cy="16" r="9" fill="#79ABEA" stroke="#0B2A5C" stroke-width="3"/></g>
+</symbol></svg>
+<header class="hero-poster">
+  <div class="container hp-grid">
+    <div class="hp-copy">
+      <span class="chip-poster">Educación STEM · Robótica</span>
+      <h1>Llevamos la <span>educación STEM</span> a todos</h1>
+      <p class="hero-sub">CultivaKits accesibles para empezar, laboratorios de robótica para tu escuela y capacitación para tus docentes. Y talleres gratuitos donde no hay presupuesto.</p>
+      <div class="hp-acciones"><a href="tu-escuela.html#formulario" class="btn btn-amarillo btn-lg">Diseñemos tu laboratorio</a><a href="productos.html" class="btn btn-contorno btn-lg">Ver CultivaKits</a></div>
+      <p class="hero-alt">¿Prefieres escribirnos? <a href="mailto:ventas@cultivatec.com.mx">ventas@cultivatec.com.mx</a> · <a href="mailto:abraham@cultivatec.com.mx">abraham@cultivatec.com.mx</a></p>
     </div>
-
-    <!-- Robot protagonista -->
-    <div class="hero-robot">
-
-      <!-- Reserva mientras carga el modelo -->
-      <svg class="robot-svg" viewBox="0 0 200 210" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="rCabeza" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#DCEAFF"/>
-          </linearGradient>
-          <linearGradient id="rVisor" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#074690"/><stop offset="1" stop-color="#0F2A6E"/>
-          </linearGradient>
-          <linearGradient id="rTorso" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#EAF2FF"/><stop offset="1" stop-color="#C3DAFB"/>
-          </linearGradient>
-        </defs>
-        <path d="M100 40V22" stroke="#074690" stroke-width="5.5" stroke-linecap="round"/>
-        <circle class="r-antena" cx="100" cy="16" r="7" fill="#3D7DD9"/>
-        <rect x="40" y="40" width="120" height="92" rx="34" fill="url(#rCabeza)" stroke="#074690" stroke-width="5.5"/>
-        <rect x="55" y="57" width="90" height="58" rx="24" fill="url(#rVisor)"/>
-        <g fill="#79ABEA">
-          <rect class="r-ojo" x="73" y="74" width="15" height="24" rx="7.5" style="transform-origin:80.5px 86px"/>
-          <rect class="r-ojo" x="112" y="74" width="15" height="24" rx="7.5" style="transform-origin:119.5px 86px"/>
-        </g>
-        <path d="M90 106q10 8 20 0" stroke="#79ABEA" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-        <rect x="24" y="68" width="15" height="34" rx="7.5" fill="#79ABEA"/>
-        <rect x="161" y="68" width="15" height="34" rx="7.5" fill="#79ABEA"/>
-        <rect x="58" y="140" width="84" height="56" rx="22" fill="url(#rTorso)" stroke="#074690" stroke-width="5.5"/>
-        <circle class="r-led" cx="82" cy="162" r="5" fill="#3D7DD9"/>
-        <circle class="r-led r-led-2" cx="100" cy="162" r="5" fill="#79ABEA"/>
-        <circle class="r-led r-led-3" cx="118" cy="162" r="5" fill="#A6C7F1"/>
-        <rect x="78" y="177" width="44" height="6" rx="3" fill="#074690" opacity=".28"/>
-      </svg>
-
-      <span class="pedestal" aria-hidden="true"></span>
+    <div class="hp-visual">
+      <p class="hp-nota" aria-hidden="true">Más niños,<br>más ideas.</p>
+      <div class="hp-foto"><img src="img/aula/ninos-presentan-carro-robot.jpg" alt="Niños presentando el carro robot que armaron en un taller de Cultivatec" width="900" height="1200" fetchpriority="high" decoding="async"></div>
+      <img class="hp-valeon valeon-3d flota" src="img/personajes/valeon-pulgar-arriba.webp" alt="Valeon, la mascota de Cultivatec, con el pulgar arriba" width="560" height="903" decoding="async">
+      <svg class="robotin hp-robot r1 flota flota-2" viewBox="0 0 240 300" aria-hidden="true" focusable="false"><use href="#robotin"/></svg><svg class="robotin hp-robot r2 flota" viewBox="0 0 240 300" aria-hidden="true" focusable="false"><use href="#robotin"/></svg>
     </div>
   </div>
-
-  
-  <svg class="hero-ola" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46 C 220 102, 470 -4, 730 44 S 1190 96, 1440 34 L1440 90 L0 90 Z"/></svg>
-  <img class="hero-valeon-saluda" src="img/valeon-saludando.webp" alt="Valeon, la mascota de Cultivatec, saludando" loading="lazy" decoding="async">
 </header>
+<div class="container hp-stats">
+  <div class="stat-card"><b>+1,500</b><strong>vidas impactadas</strong><p>Niñas y niños que han aprendido robótica con nosotros</p></div>
+  <div class="stat-card"><b>Decenas</b><strong>de escuelas e instituciones</strong><p>Con presencia por todo México e impacto internacional</p></div>
+  <div class="stat-card"><b>24 h</b><strong>hábiles de respuesta</strong><p>Escríbenos y te respondemos con una propuesta</p></div>
+</div>
+
 
 <section class="section panel-cielo" aria-labelledby="vias-t">
   <div class="container">
@@ -331,8 +252,8 @@
     <div class="nt-grid3 reveal" style="margin-top:22px">
       <article class="nt-card nt-vert"><a class="nt-img" href="noticias/beca-lideres-del-manana-tec-de-monterrey.html" tabindex="-1" aria-hidden="true"><img src="img/noticias/beca-lideres-del-manana.jpg" alt="" width="600" height="450" loading="lazy" decoding="async"></a>
         <div class="nt-cuerpo"><span class="nt-tag">Reconocimiento · 2025</span><h3><a href="noticias/beca-lideres-del-manana-tec-de-monterrey.html">El fundador y el proyecto Cultivatec ganan la beca Líderes del Mañana del Tec</a></h3><p>Una beca equivalente a más de un millón de pesos para cursar la carrera de Mecatrónica gratis en el Tec de Monterrey.</p><a class="link-arrow" href="noticias/beca-lideres-del-manana-tec-de-monterrey.html">Leer más <i class="ph-bold ph-arrow-right"></i></a></div></article>
-      <article class="nt-card"><a class="nt-img" href="curso-robotics-winter-camp.html" tabindex="-1" aria-hidden="true"><img src="img/cursos/winter-camp-sm.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></a>
-        <div class="nt-cuerpo"><span class="nt-tag">Nuevo curso · En línea</span><h3><a href="curso-robotics-winter-camp.html">Robotics Winter Camp: robótica en línea para niños de 10 a 13 años</a></h3><p>5 sábados de 2 horas, del 19 de diciembre al 23 de enero, en Tinkercad. $1,599 MXN. Cupo limitado.</p><a class="link-arrow" href="curso-robotics-winter-camp.html">Leer más <i class="ph-bold ph-arrow-right"></i></a></div></article>
+      <article class="nt-card"><a class="nt-img" href="solicitar-curso-de-robotica.html" tabindex="-1" aria-hidden="true"><img src="img/aula/equipo-colegio-armando.jpg" alt="" width="600" height="450" loading="lazy" decoding="async"></a>
+        <div class="nt-cuerpo"><span class="nt-tag">Cursos</span><h3><a href="solicitar-curso-de-robotica.html">Solicita un curso de robótica</a></h3><p>Para tu hija o hijo, tu escuela o tu grupo. Déjanos tus datos y te contactamos.</p><a class="link-arrow" href="solicitar-curso-de-robotica.html">Solicitar curso <i class="ph-bold ph-arrow-right"></i></a></div></article>
       <article class="nt-card"><a class="nt-img" href="noticias/convocatoria-embajadores-cultivatec.html" tabindex="-1" aria-hidden="true"><img src="img/noticias/convocatoria-embajadores.jpg" alt="" width="600" height="450" loading="lazy" decoding="async"></a>
         <div class="nt-cuerpo"><span class="nt-tag">Convocatoria</span><h3><a href="noticias/convocatoria-embajadores-cultivatec.html">Cultivatec abre su convocatoria para embajadores: ¡únete!</a></h3><p>Si te apasiona la robótica y quieres impulsar la innovación, este es tu momento. Llena el formulario.</p><a class="link-arrow" href="noticias/convocatoria-embajadores-cultivatec.html">Leer más <i class="ph-bold ph-arrow-right"></i></a></div></article>
     </div>
@@ -354,6 +275,19 @@
 </section>
 
 <!-- ==================== CURSOS ==================== -->
+<!-- ==================== WOKOV (app próxima) ==================== -->
+<section class="section panel-curvo sec-poster wk-home" aria-labelledby="wk-h-t">
+  <div class="container wk-split">
+    <div>
+      <span class="chip-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19l10.5-9.5z" fill="#34A853"/><path d="M4 2.5l10.5 9.5 3.4-3.1L6.6 2.2C5.5 1.6 4 1.7 4 2.5z" fill="#4285F4"/><path d="M4 21.5l10.5-9.5 3.4 3.1-11.3 6.7c-1.1.6-2.6.5-2.6-.3z" fill="#EA4335"/><path d="M17.9 8.9l3.2 1.9c1 .6 1 1.8 0 2.4l-3.2 1.9-3.4-3.1z" fill="#FBBC04"/></svg><span><small>Próximamente en</small>Google Play</span></span>
+      <h2 class="sec-title" id="wk-h-t" style="margin:18px 0 14px;font-size:clamp(2rem,4vw,3.1rem);line-height:1.05">WOKOV: aprende robótica <span style="color:#9BE564">jugando</span></h2>
+      <p style="color:#DCE8FA;font-size:1.125rem;line-height:1.6;max-width:520px;margin:0 0 22px">La app de Cultivatec para aprender robótica y electrónica desde el celular: programa un Arduino, arma circuitos, supera retos con un robot 3D y completa 12 misiones de código.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="wokov.html#avisame" class="btn btn-amarillo btn-lg">Avísame cuando salga</a><a href="wokov.html" class="btn btn-contorno btn-lg">Conocer WOKOV</a></div>
+    </div>
+    <div class="wk-fan"><img class="p2" src="img/wokov/06_simulador-ley-de-ohm.webp" alt="" width="640" height="1205" loading="lazy" decoding="async"><img class="p3" src="img/wokov/04_robot-3d.webp" alt="" width="640" height="1205" loading="lazy" decoding="async"><img class="p1" src="img/wokov/02_circuitos-arduino.webp" alt="WOKOV: simulador de Arduino con protoboard y semáforo de LEDs" width="640" height="1205" loading="lazy" decoding="async"><img class="wokov-peek" src="img/wokov/personaje/wokov-peek.webp" alt="" width="322" height="434" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
 <section class="section panel-curvo panel-navy cursos-sec" aria-labelledby="cur-t">
   <div class="container">
     <div class="sec-head reveal"><h2 class="sec-title" id="cur-t">Cursos para niños, escuelas y docentes</h2><p class="sec-sub">Desde el primer circuito hasta robots de competencia. Los llevamos a tu plantel y los adaptamos a la edad y al tiempo de cada grupo.</p></div>
@@ -376,7 +310,7 @@
 <section class="section bg-white" aria-labelledby="esc-t">
   <div class="container">
     <div class="banner-escuela reveal">
-      <img src="img/valeon-saludando.webp" alt="" width="130" height="191" loading="lazy">
+      <img src="img/personajes/valeon-senala.webp" alt="" width="130" height="177" loading="lazy">
       <div><h2 id="esc-t">Laboratorio de robótica, capacitación docente y programas STEM</h2><p>Una solución personalizada para tu escuela, según tu presupuesto, tu espacio y tus objetivos académicos.</p></div>
       <a href="tu-escuela.html" class="btn btn-white btn-lg">Conoce Tu escuela</a>
     </div>
@@ -391,7 +325,7 @@
   <div class="armado" data-paso="0">
     <div class="container armado-stage">
       <div style="position:relative">
-        <img class="armado-valeon" src="img/valeon-saludando.webp" alt="" width="44" height="65" loading="lazy" decoding="async">
+        <img class="armado-valeon" src="img/personajes/valeon-saluda.webp" alt="" width="44" height="69" loading="lazy" decoding="async">
         <ol class="pasos cuatro">
           <li><h3>Comprender</h3><p>Entiende la idea detrás del proyecto.</p></li>
           <li><h3>Construir</h3><p>Arma el circuito con sus propias manos.</p></li>
@@ -440,7 +374,7 @@
 <section class="section-sm bg-sky">
   <div class="container">
     <div class="bloque-cta reveal">
-      <img class="cta-valeon" src="img/valeon-robot.webp" alt="" width="150" height="189" loading="lazy" decoding="async">
+      <img class="cta-valeon" src="img/personajes/valeon-sorprendido.webp" alt="" width="150" height="247" loading="lazy" decoding="async">
       <h2>¿Hablamos de tu escuela o de un CultivaKit?</h2>
       <p>Cuéntanos qué necesitas. Si todavía no lo tienes claro, también te orientamos.</p>
       <div class="acciones"><a href="tu-escuela.html#formulario" class="btn btn-white btn-lg">Diseñemos tu laboratorio</a><a href="mailto:ventas@cultivatec.com.mx" class="btn btn-glass btn-lg"><i class="ph-bold ph-envelope-simple" aria-hidden="true"></i> Escribir a ventas</a></div>
@@ -469,6 +403,7 @@
           <li><a href="productos.html#kit-1">CultivaKit 1.0</a></li>
           <li><a href="productos.html#kit-2">CultivaKit 2.0</a></li>
           <li><a href="productos.html#kit-3">CultivaKit 3.0</a></li>
+          <li><a href="wokov.html">WOKOV (app)</a></li>
           <li><a href="mailto:ventas@cultivatec.com.mx">Pedir cotización</a></li>
         </ul>
       </div>
@@ -518,21 +453,6 @@
 </div>
 <div class="cta-movil" id="cta-movil"><a href="tu-escuela.html#formulario" class="btn btn-primary">Diseñemos tu laboratorio</a></div>
 <button class="back-to-top" aria-label="Volver arriba"><i class="ph-bold ph-caret-up"></i></button>
-<script type="module">
-  // Se importa aparte y sólo si procede: el módulo decide si vale la pena
-  const montar = () => import('./js/robot3d.js?v=20260729j').then(m => {
-    const host = document.querySelector('.robot-3d');
-    if (!host) return;
-    // En móvil no hay viaje: el lienzo se monta en el hueco del hero
-    if (!matchMedia('(min-width: 861px)').matches) {
-      document.querySelector('.hero-robot')?.appendChild(host);
-    }
-    return m.montarRobot3D(host);            // si falla, se queda el SVG
-  }).catch(() => {});
-  // three.js (~0,5 MB desde esm.sh) se pide cuando la página ya cargó y el navegador está libre
-  const cuando = () => ('requestIdleCallback' in window) ? requestIdleCallback(montar, { timeout: 2500 }) : setTimeout(montar, 800);
-  if (document.readyState === 'complete') cuando(); else addEventListener('load', cuando, { once: true });
-</script>
 <script src="js/main.js?v=20260729j"></script>
 <script src="js/sitio.js" defer></script>
 <script src="js/animaciones.js" defer></script>

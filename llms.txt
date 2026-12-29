@@ -3,7 +3,8 @@
 > Cultivatec es una empresa mexicana de robótica educativa y educación STEM, con sede en Mexicali (B.C.) y Monterrey (N.L.), fundada en enero de 2023 por Abraham Doñate. Ofrece una plataforma web de laboratorios virtuales, CultivaKits para principiantes, y diseño de laboratorios de robótica, capacitación docente y programas STEM para escuelas.
 
 ## Qué ofrece
-- **Cultivatec School, el software (school.cultivatec.com.mx):** laboratorio STEM en el navegador, sin instalar nada. Incluye simulador de circuitos con medición en vivo, programación por bloques que muestra el código C++ equivalente, diseño 3D con exportación STL y un panel docente con planeación por IA y seguimiento del avance. Placas soportadas: Arduino UNO, Arduino Nano, ESP32 DevKit, micro:bit v2 y Raspberry Pi Pico.
+- **Cultivatec School (school.cultivatec.com.mx):** plataforma por suscripción para enseñar STEM y robótica sin ser especialista, pensada para docentes sin experiencia que quieren aprender STEM mientras enseñan. Incluye 19 clases listas con guion minuto a minuto (preguntas para el grupo, errores comunes y cómo evaluar), 10 laboratorios virtuales (circuitos, sensores, control y programación con Arduino), modo proyector para mostrar cada clase en pantalla grande, tareas con simulador y seguimiento de retos por alumno, clases sin computadora y con kits físicos, y constancias de logro imprimibles. Funciona en computadora, tableta o celular. Hay una demostración disponible; los planes de suscripción se cotizan según la escuela.
+  - También incluye: laboratorio STEM en el navegador, sin instalar nada. Incluye simulador de circuitos con medición en vivo, programación por bloques que muestra el código C++ equivalente, diseño 3D con exportación STL y un panel docente con planeación por IA y seguimiento del avance. Placas soportadas: Arduino UNO, Arduino Nano, ESP32 DevKit, micro:bit v2 y Raspberry Pi Pico.
 - **CultivaKits:** CultivaKit 1.0 (enciende tu primer LED, $140 MXN), 2.0 (construye tu semáforo, $150 MXN) y 3.0 (crea tu primera alarma interactiva, $170 MXN). Precios publicados en el sitio; confirmar disponibilidad con ventas.
 - **Para escuelas:** diseño y equipamiento de laboratorios de robótica, capacitación docente y programas, talleres y cursos STEM, siempre con propuesta a la medida (no hay paquete único).
 - **Impacto social:** programas de robótica para niños con menos oportunidades, con opciones de colaboración para empresas.
@@ -23,8 +24,11 @@
 ## Noticias
 - [Noticias de Cultivatec](https://cultivatec.com.mx/noticias.html): Cultivatec llega a más de 1,500 vidas impactadas; El fundador y el proyecto Cultivatec ganan la beca Líderes del Mañana del Tec de Monterrey; El fundador de Cultivatec completa el programa de alto rendimiento Ignite del Tec de Monterrey; El Tec de Monterrey reconoce la trayectoria del fundador de Cultivatec; Fundación Banco Base confía en Cultivatec y dona kits de robótica; Cultivatec abre su convocatoria para embajadores: ¡únete!.
 
+## App
+- [WOKOV](https://cultivatec.com.mx/wokov.html): app de Cultivatec para aprender robótica y electrónica desde el celular (simulador de Arduino con protoboard, diagramas electrónicos, Ley de Ohm, condicionales con LED, robot 3D con retos y 12 misiones de código). Próximamente en Google Play.
+
 ## Novedades
-- [Robotics Winter Camp](https://cultivatec.com.mx/curso-robotics-winter-camp.html): curso de robótica 100% en línea para niñas y niños de 10 a 13 años; 5 sábados de 2 horas, del 19 de diciembre al 23 de enero, en Tinkercad; $1,599 MXN; cupo limitado.
+- [Solicitar curso de robótica](https://cultivatec.com.mx/solicitar-curso-de-robotica.html): formulario para pedir un curso para niñas y niños, escuelas o grupos.
 - Cursos y talleres para escuelas: robótica, programación por bloques, videojuegos, electrónica, Arduino, diseño 3D, robótica de competencia y capacitación docente ([catálogo](https://cultivatec.com.mx/cursos.html)).
 
 ## Recursos para docentes (gratuitos)
